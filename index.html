@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CODINGCAMPSTORE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">No need to be complicated while there is</p>
+      <h1 class="hero-title">CODINGCAMP<span>STORE</span></h1>
+      <p class="hero-desc">
+        Your one-stop destination for premium furniture and fashion — curated with taste,
+        priced for everyone. Discover a world where style meets simplicity.
+      </p>
+      <a href="#shop" class="btn-primary">Explore Our Collection</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-label">About Us</span>
+          <h2>We Believe Shopping Should Be Simple</h2>
+          <p>
+            CODINGCAMPSTORE was founded on a single belief: great style shouldn't come with
+            great complexity. We handpick every piece of furniture and clothing in our store
+            to ensure quality, elegance, and affordability walk hand in hand.
+          </p>
+          <p>
+            From minimalist sofas to timeless wardrobe staples, our collection is designed
+            for people who appreciate the finer things — without the fuss. Browse, choose,
+            and enjoy. It really is that simple.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Products</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2K+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Quality Assured</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <div class="about-img-box">
+            <div class="about-img-inner"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SHOP SECTION ===== -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <span class="section-label">Our Collection</span>
+      <h2 class="section-title">Find What You're Looking For</h2>
+
+      <!-- Search & Filter Bar -->
+      <div class="search-bar">
+        <div class="search-input-wrap">
+          <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Search products..." />
+        </div>
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="furniture">Furniture</button>
+          <button class="filter-btn" data-filter="clothes">Clothes</button>
+        </div>
+        <div class="sort-wrap">
+          <select id="sortSelect">
+            <option value="default">Sort: Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Results Count -->
+      <p class="results-count" id="resultsCount"></p>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid"></div>
+
+      <!-- No Results -->
+      <div class="no-results hidden" id="noResults">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <p>No products found. Try a different search.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CODINGCAMP<span>STORE</span></h3>
+          <p>No need to be complicated while there is CODINGCAMPSTORE.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#shop">Shop</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#shop">Furniture</a></li>
+            <li><a href="#shop">Clothes</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📍 Semarang, Indonesia</p>
+          <p>📧 hello@codingcampstore.id</p>
+          <p>📞 +62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CODINGCAMPSTORE. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
